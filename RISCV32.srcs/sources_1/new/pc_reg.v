@@ -23,6 +23,7 @@
 module pc_reg (
     input clk,
     input rst_n,
+    input stall,
     input [31:0] pc_in,
     output reg [31:0] pc_out
 );
@@ -30,7 +31,7 @@ module pc_reg (
     always @(posedge clk) begin
         if (!rst_n) begin
             pc_out <= 32'h00000000;
-        end else begin
+        end else if (!stall) begin
             pc_out <= pc_in;
         end
     end
