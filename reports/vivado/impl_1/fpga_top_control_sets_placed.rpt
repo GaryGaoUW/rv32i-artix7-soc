@@ -1,0 +1,112 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Sun Nov 15 21:50:43 2026
+| Host         : GaryDeskTop running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file fpga_top_control_sets_placed.rpt
+| Design       : fpga_top
+| Device       : xc7a50t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    34 |
+|    Minimum number of control sets                        |    34 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |     3 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    34 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     0 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |    34 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               0 |            0 |
+| No           | No                    | Yes                    |             343 |          142 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |              31 |            5 |
+| Yes          | Yes                   | No                     |            1023 |          342 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------------+--------------------------------------------+-------------------------+------------------+----------------+--------------+
+|     Clock Signal     |                Enable Signal               |     Set/Reset Signal    | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------------+--------------------------------------------+-------------------------+------------------+----------------+--------------+
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_id_ex/E[0]                    | u_cpu/u_id_stage/p_0_in |                5 |             31 |         6.20 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_id_ex/ex_wb_sel_o_reg[0]_1    | u_cpu/u_id_stage/p_0_in |                8 |             31 |         3.88 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_14[0] | u_cpu/u_id_stage/p_0_in |               11 |             32 |         2.91 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/E[0]                   | u_cpu/u_id_stage/p_0_in |               11 |             32 |         2.91 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_11[0] | u_cpu/u_id_stage/p_0_in |                6 |             32 |         5.33 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_15[0] | u_cpu/u_id_stage/p_0_in |               10 |             32 |         3.20 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_10[0] | u_cpu/u_id_stage/p_0_in |               14 |             32 |         2.29 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_29[0] | u_cpu/u_id_stage/p_0_in |                8 |             32 |         4.00 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_17[0] | u_cpu/u_id_stage/p_0_in |               13 |             32 |         2.46 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_22[0] | u_cpu/u_id_stage/p_0_in |               16 |             32 |         2.00 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_16[0] | u_cpu/u_id_stage/p_0_in |               11 |             32 |         2.91 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_5[0]  | u_cpu/u_id_stage/p_0_in |               10 |             32 |         3.20 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_3[0]  | u_cpu/u_id_stage/p_0_in |               10 |             32 |         3.20 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_6[0]  | u_cpu/u_id_stage/p_0_in |               19 |             32 |         1.68 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_18[0] | u_cpu/u_id_stage/p_0_in |                8 |             32 |         4.00 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_1[0]  | u_cpu/u_id_stage/p_0_in |               11 |             32 |         2.91 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_12[0] | u_cpu/u_id_stage/p_0_in |               10 |             32 |         3.20 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_19[0] | u_cpu/u_id_stage/p_0_in |                8 |             32 |         4.00 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_28[0] | u_cpu/u_id_stage/p_0_in |               10 |             32 |         3.20 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_30[0] | u_cpu/u_id_stage/p_0_in |               16 |             32 |         2.00 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_20[0] | u_cpu/u_id_stage/p_0_in |               10 |             32 |         3.20 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_23[0] | u_cpu/u_id_stage/p_0_in |               11 |             32 |         2.91 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_8[0]  | u_cpu/u_id_stage/p_0_in |               12 |             32 |         2.67 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_9[0]  | u_cpu/u_id_stage/p_0_in |                7 |             32 |         4.57 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_21[0] | u_cpu/u_id_stage/p_0_in |               12 |             32 |         2.67 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_25[0] | u_cpu/u_id_stage/p_0_in |                8 |             32 |         4.00 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_27[0] | u_cpu/u_id_stage/p_0_in |               11 |             32 |         2.91 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_7[0]  | u_cpu/u_id_stage/p_0_in |               10 |             32 |         3.20 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_4[0]  | u_cpu/u_id_stage/p_0_in |                9 |             32 |         3.56 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_13[0] | u_cpu/u_id_stage/p_0_in |                9 |             32 |         3.56 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_24[0] | u_cpu/u_id_stage/p_0_in |               10 |             32 |         3.20 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_26[0] | u_cpu/u_id_stage/p_0_in |               13 |             32 |         2.46 |
+|  i_clk_25m_IBUF_BUFG | u_cpu/u_pipe_mem_wb/wb_reg_wen_o_reg_2[0]  | u_cpu/u_id_stage/p_0_in |               10 |             32 |         3.20 |
+|  i_clk_25m_IBUF_BUFG |                                            | u_cpu/u_id_stage/p_0_in |              142 |            343 |         2.42 |
++----------------------+--------------------------------------------+-------------------------+------------------+----------------+--------------+
+
+
